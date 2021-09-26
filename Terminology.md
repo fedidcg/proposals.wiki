@@ -1,11 +1,12 @@
 # Proposed terminology for the community group
 
 * Identifiers: 
+
+   * Directed identifiers: A directed identifier is a user identifier that is unique for each site they’re visiting. A goal of anti-tracking policy is to promote user identifiers to become directed identifiers.
+
+   * Global identifiers: A global identifier is a string that identifies a particular user independent of which site they’re visiting (e.g. email addresses and phone numbers). Users generally have relatively few global identifiers and can usually list and recognize them. A goal of anti-tracking policy is to prevent user identifiers from becoming global identifiers.
+
    * User identifiers: A user identifier is a pair of a site and a (potentially-large) integer allocated by that site that is used to identify a user on that site. A single user will generally have many user IDs that refer to them, and a single site may or may not know that multiple user identifiers refer to the same user.
-
-   * A global identifier is a string that identifies a particular user independent of which site they’re visiting (e.g. email addresses and phone numbers). Users generally have relatively few global identifiers and can usually list and recognize them. A goal of anti-tracking policy is to prevent user identifiers from becoming global identifiers.
-
-   * A directed identifier is a user identifier that is unique for each site they’re visiting. A goal of anti-tracking policy is to promote user identifiers to become directed identifiers.
 
 * Origin:  An origin is defined as a combination of URI scheme, hostname, and port number.
    * See [Wikipedia](https://en.wikipedia.org/wiki/Same-origin_policy)
