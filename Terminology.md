@@ -19,7 +19,9 @@ A party is defined by Tracking Preference Expression (DNT) as "a natural person,
    * First Party: The first party for a user action is the party that controls the origin of the top-level browsing context under which the action happened. Intuitively, this is the owner of the domain in the browser’s URL bar. This differs from Mozilla’s definition in that Mozilla defines other parties as first parties if the user can easily discover which party it is and intends to interact with that party, for example to allow sign-in widgets to be first-party.
    * Third Party: A third party for a user action is any party that isn’t the first party or the user (the second party).
 
-## Sanctioned tracking: tracking based upon standards \[that\] allows researchers, advocates, and regulators to leverage their visibility and use tools to identify and evaluate the privacy-sensitive behavior of online tracking.
+## Sanctioned tracking
+
+tracking based upon standards \[that\] allows researchers, advocates, and regulators to leverage their visibility and use tools to identify and evaluate the privacy-sensitive behavior of online tracking.
    * See [Unsanctioned Web Tracking](https://www.w3.org/2001/tag/doc/unsanctioned-tracking/)
 
 * Site: A site is a set of origins that are all same site with each other. Note that there are problems (Public Suffix List Problems) with using registrable domains as a logical boundary.
